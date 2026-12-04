@@ -8,7 +8,7 @@
 
 ## 🌐 Sitio en vivo
 
-**[https://abrahamramoskd.github.io/humbrahexx.github.io/](https://abrahamramoskd.github.io/humbrahexx.github.io/)**
+**[https://umbrahexx-studio.github.io/humbrahexx.github.io/](https://umbrahexx-studio.github.io/humbrahexx.github.io/)**
 
 ---
 
@@ -18,7 +18,7 @@
 
 | Red | Enlace |
 | --- | --- |
-| 🐙 GitHub | [github.com/abrahamramoskd](https://github.com/abrahamramoskd) |
+| 🐙 GitHub | [github.com/umbrahexx-studio](https://github.com/umbrahexx-studio) |
 | 👤 Facebook | [facebook.com/humbrahexx](https://www.facebook.com/humbrahexx/) |
 | 🏢 Facebook estudio | [facebook.com/ivalitystudios](https://www.facebook.com/ivalitystudios) |
 | 💼 LinkedIn | [linkedin.com/in/abraham-ramos-6b3740403](https://www.linkedin.com/in/abraham-ramos-6b3740403/) |
