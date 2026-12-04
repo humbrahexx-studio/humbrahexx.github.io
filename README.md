@@ -1,6 +1,6 @@
-# HUMBRAHEXX — Repositorio
+# Humbrahexx Studio — Sitio web
 
-> Portafolio personal · Full Stack · 3D · VR · Entornos Virtuales  
+> Sitio oficial de Humbrahexx Studio · Full Stack · 3D · VR · Entornos Virtuales  
 > Agencia digital en **Cadereyta Jiménez, Nuevo León, México**.  
 > Desarrollo web, software a medida, videojuegos, simulación virtual y modelado 3D.
 
@@ -8,22 +8,21 @@
 
 ## 🌐 Sitio en vivo
 
-**[https://umbrahexx-studio.github.io/humbrahexx.github.io/](https://umbrahexx-studio.github.io/humbrahexx.github.io/)**
+**[https://humbrahexx-studio.github.io/humbrahexx.github.io/](https://humbrahexx-studio.github.io/humbrahexx.github.io/)**
 
 ---
 
-## 👤 Autor
+## 👤 Contacto
 
-**Jorge Abraham Alanis Ramos** — *Humbrahexx*
+**Humbrahexx Studio**
 
 | Red | Enlace |
 | --- | --- |
-| 🐙 GitHub | [github.com/umbrahexx-studio](https://github.com/umbrahexx-studio) |
+| 🐙 GitHub | [github.com/humbrahexx-studio](https://github.com/humbrahexx-studio) |
 | 👤 Facebook | [facebook.com/humbrahexx](https://www.facebook.com/humbrahexx/) |
-| 🏢 Facebook estudio | [facebook.com/ivalitystudios](https://www.facebook.com/ivalitystudios) |
 | 💼 LinkedIn | [linkedin.com/in/abraham-ramos-6b3740403](https://www.linkedin.com/in/abraham-ramos-6b3740403/) |
 | 💬 WhatsApp | [+52 1 828 105 0910](https://wa.me/528281050910) |
-| ✉️ Email | [jaalanisramos@gmail.com](mailto:jaalanisramos@gmail.com) |
+| ✉️ Email | [contacto.hbxx@gmail.com](mailto:contacto.hbxx@gmail.com) |
 | 📍 Ubicación | [Cadereyta Jiménez, NL, México](https://maps.google.com/?q=Cadereyta+Jimenez+Nuevo+Leon+Mexico) |
 
 ---
@@ -122,11 +121,10 @@ El sitio está optimizado para posicionamiento local en Cadereyta Jiménez y Nue
 El footer incluye los siguientes íconos con tooltips:
 
 1. 💬 **WhatsApp** — `+52 1 828 105 0910`
-2. 👤 **Facebook Humbrahexx** — perfil personal del desarrollador
-3. 🏢 **Facebook Ivality Studios** — página del estudio
-4. 🐙 **GitHub** — repositorio `abrahamramoskd`
-5. 💼 **LinkedIn** — perfil profesional
-6. ✉️ **Email** — `jaalanisramos@gmail.com`
+2. 👤 **Facebook Humbrahexx** — página de Humbrahexx Studio
+3. 🐙 **GitHub** — `humbrahexx-studio`
+4. 💼 **LinkedIn** — perfil profesional
+5. ✉️ **Email** — `contacto.hbxx@gmail.com`
 
 ---
 
@@ -151,19 +149,4 @@ El sitio incluye un mapa embebido de **Google Maps** apuntando a Cadereyta Jimé
 
 ---
 
-## 🚀 Despliegue
-
-El sitio es estático — no requiere backend. Solo sube los archivos a cualquier hosting:
-
-```bash
-# Servidor local para desarrollo:
-npx serve .
-# o
-python -m http.server 8080
-```
-
-Compatible con: **GitHub Pages**, **Netlify**, **Vercel**, **cPanel**, **cualquier hosting compartido**.
-
----
-
-*© 2025 Abraham Ramos. Hecho con ❤️ en Cadereyta Jiménez, NL.*
+*© 2026 Humbrahexx Studio. Hecho con ❤️ en Cadereyta Jiménez, NL.*
